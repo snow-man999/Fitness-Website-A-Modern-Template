@@ -28,10 +28,7 @@ A **modern, responsive** fitness website template designed for **gyms, personal 
 ## 📥 Installation & Usage
 
 - Clone the repository:
-
-  ```sh
-  git clone https://github.com/vipulsuthar1144/fitness-website.git
-  ```
+  https://github.com/snow-man999/Fitness-Website-A-Modern-Template
 
 - Open the project in **VS Code**.
 - Open with **LIVE SERVER**.
@@ -43,6 +40,3 @@ Love this project? Want to make it even better? Feel free to **open issues, subm
 ## **📬 Let's Connect!**
 
 Got feedback or ideas? Reach out to me! I’d love to hear from you. 🎉
-
-- 📧 Email: vipulsuthar1144@gmail.com
-- 💼 LinkedIn: [Vipul Suthar | LinkedIn](https://www.linkedin.com/in/vipulsuthar1144/)
